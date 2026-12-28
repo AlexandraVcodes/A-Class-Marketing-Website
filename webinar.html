@@ -16,8 +16,13 @@
 
     <meta
       property="og:title"
-      content="Kostenloses Webinar: Positionierung und Zielgruppenansprache"
+      content="Kostenloses Webinar: Positionierung und Zielgruppenansprache mit Mini-Verkaufscoaching"
     />
+
+    <!-- Cookie-Banner: lädt Google, Meta und LinkedIn erst nach Zustimmung -->
+    <link rel="stylesheet" href="cookie-banner.css" />
+    <script defer src="cookie-banner.js"></script>
+
     <!-- Meta Pixel Code -->
     <script>
       !(function (f, b, e, v, n, t, s) {
@@ -1272,9 +1277,14 @@
       document
         .getElementById("pdf-download-btn")
         .addEventListener("click", function () {
-          gtag("event", "expertinnentipps_download", {
-            send_to: "G-SFM6V5V4D4",
-          });
+          if (
+            window.CookieConsent &&
+            CookieConsent.acceptedCategory("statistik")
+          ) {
+            gtag("event", "expertinnentipps_download", {
+              send_to: "G-SFM6V5V4D4",
+            });
+          }
         });
     </script>
 
@@ -1286,6 +1296,13 @@
           <a href="mailto:alexandra@a-class-marketing.at"
             >alexandra@a-class-marketing.at</a
           >
+        </p>
+        <p>
+          <a href="https://www.a-class-marketing.at/imprint.html"
+            >Impressum & Datenschutz</a
+          >
+          ·
+          <a href="#" data-cc="show-preferencesModal">Cookie-Einstellungen</a>
         </p>
         <p>© Positionierung & Zielgruppenansprache Webinar</p>
       </div>
