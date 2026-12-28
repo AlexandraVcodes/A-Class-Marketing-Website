@@ -453,6 +453,49 @@
         margin-bottom: calc(var(--grid) * 4);
       }
 
+      /* PDF-Download */
+      section.pdf-download {
+        text-align: center;
+      }
+      section.pdf-download p {
+        max-width: 600px;
+        margin: 0 auto calc(var(--grid) * 4);
+      }
+      .btn.btn-outline {
+        background-color: transparent;
+        border-color: var(--purple);
+        color: var(--purple);
+      }
+      .btn.btn-outline:hover {
+        background-color: var(--purple);
+        color: var(--white);
+      }
+      @media (max-width: 720px) {
+        section.pdf-download {
+          padding: calc(var(--grid) * 5) 0;
+        }
+        section.pdf-download .eyebrow {
+          margin-bottom: var(--grid);
+        }
+        section.pdf-download h2 {
+          font-size: 22px;
+          margin-bottom: calc(var(--grid) * 2);
+          text-wrap: balance;
+        }
+        section.pdf-download p {
+          font-size: 16px;
+          margin-bottom: calc(var(--grid) * 3);
+          text-wrap: balance;
+        }
+        section.pdf-download .btn {
+          max-width: 400px;
+          margin: 0 auto;
+          padding: 16px;
+          font-size: 16px;
+          line-height: 1.3;
+        }
+      }
+
       /* Footer */
       footer {
         background-color: var(--black);
@@ -1202,6 +1245,24 @@
         <!-- END - We recommend to place the above code in footer or bottom of your website html  -->
 
         <!-- End Brevo Form -->
+      </div>
+    </section>
+
+    <!-- PDF-Download: 24 Expertinnentipps -->
+    <section class="pdf-download" id="tipps-pdf">
+      <div class="container">
+        <span class="eyebrow">Gratis für dich</span>
+        <h2>Termin passt nicht oder du willst gleich loslegen?</h2>
+        <p>
+          Hol dir meine 24 Expertinnentipps zu Positionierung &amp;
+          Zielgruppenansprache: kostenlos als PDF.
+        </p>
+        <a
+          href="sources/24-expertinnentipps.pdf"
+          class="btn btn-outline"
+          download
+          >24 Tipps als PDF herunterladen</a
+        >
       </div>
     </section>
 
