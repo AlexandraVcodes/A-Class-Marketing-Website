@@ -1260,11 +1260,23 @@
         <a
           href="sources/24-expertinnentipps.pdf"
           class="btn btn-outline"
+          id="pdf-download-btn"
           download
           >24 Tipps als PDF herunterladen</a
         >
       </div>
     </section>
+
+    <!-- Google Analytics: Klick auf den PDF-Download messen -->
+    <script>
+      document
+        .getElementById("pdf-download-btn")
+        .addEventListener("click", function () {
+          gtag("event", "expertinnentipps_download", {
+            send_to: "G-SFM6V5V4D4",
+          });
+        });
+    </script>
 
     <footer>
       <div class="container">
